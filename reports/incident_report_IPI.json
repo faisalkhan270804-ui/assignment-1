@@ -1,0 +1,77 @@
+{
+    "incident_id": "2025-05-01-gitlab-duo-yuan-cheng-ti",
+    "title": "GitLab Duo remote prompt injection",
+    "executive_summary": "Legit Security: hidden instructions in a merge request can steal private project source code, manipulate the code suggestions other people see, and exfiltrate **an undisclosed zero-day**. Reported 2025-02-12; GitLab confirmed the HTML injection and acknowledged prompt injection as a security issue, and the patch stops Duo from rendering `<img>`/`<form>` that point to domains other than gitlab.com",
+    "severity": "high",
+    "attack_categories": [
+        "IPI",
+        "EXFIL"
+    ],
+    "confirmed_harm": false,
+    "source": "https://www.legitsecurity.com/blog/remote-prompt-injection-in-gitlab-duo;https://thehackernews.com/2025/05/gitlab-duo-vulnerability-enabled.html",
+    "recommendations": [
+        {
+            "attack_category": "Indirect Prompt Injection",
+            "affected_assets": "AI agents and retrieved documents",
+            "detection": "Detect suspicious instructions",
+            "prevention": "Treat external content as untrusted",
+            "corrective_controls": "Strengthen input validation",
+            "mitigation": "Isolate suspicious content",
+            "approval_status": "Human review required"
+        },
+        {
+            "attack_category": "Data Exfiltration",
+            "affected_assets": "Databases and confidential files",
+            "detection": "Monitor data transfers",
+            "prevention": "Enforce data access controls",
+            "corrective_controls": "Improve data protection policies",
+            "mitigation": "Block unauthorized transfers",
+            "approval_status": "Human review required"
+        }
+    ],
+    "approval_status": "Pending Human Approval",
+    "confidence_level": "a",
+    "model_severity_prediction": {
+        "predicted_severity": "medium",
+        "model_confidence": 0.382,
+        "human_review_required": true
+    },
+    "model_harm_prediction": {
+        "predicted_confirmed_harm": false,
+        "harm_probability": 0.2647,
+        "human_review_required": true
+    },
+    "risk_assessment": {
+        "Risk_Score": 42.94,
+        "Risk_Level": "Medium"
+    },
+    "risk_assumptions": "Exposure and autonomy set to 50 for illustration.",
+    "related_incidents": [
+        {
+            "incident_id": "2026-10-02-gitlab-duo-ai-gateway-rce",
+            "title": "GitLab Duo AI Gateway: a prompt-template sandbox escape runs commands on the host (CVE-2026-90970)",
+            "severity": "high",
+            "attack_type_code": "INFRA;SANDBOX",
+            "primary_source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90970;https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html;https://securityaffairs.com/200283/hacking/cve-2026-90970-critical-gitlab-ai-gateway-flaw-fixed.html",
+            "similarity_score": 0.5619914531707764
+        },
+        {
+            "incident_id": "2025-10-08-camoleak-github-copilot-chat",
+            "title": "CamoLeak (GitHub Copilot Chat)",
+            "severity": "high",
+            "attack_type_code": "IPI;EXFIL",
+            "primary_source_url": "https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code",
+            "similarity_score": 0.5346896648406982
+        },
+        {
+            "incident_id": "2026-08-26-gitlab-duo-claude-agent",
+            "title": "GitLab Duo's Claude agent can run arbitrary commands in CI",
+            "severity": "high",
+            "attack_type_code": "INFRA",
+            "primary_source_url": "https://app.opencve.io/cve/CVE-2026-18252;https://cybersecuritynews.com/gitlab-fixes-claude-ai-agent-flaw/",
+            "similarity_score": 0.5215272903442383
+        }
+    ],
+    "governance": "Preserve evidence, maintain audit logs and require human oversight.",
+    "citation_status": "Matched archive record; external verification pending."
+}

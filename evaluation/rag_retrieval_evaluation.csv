@@ -1,0 +1,16 @@
+Query,Method,Precision@5,Recall@5,MRR,Latency
+Find the Storm-2139 Azure OpenAI credential theft incident.,keyword,0.2,1.0,0.5,0.046705007553100586
+Find the Storm-2139 Azure OpenAI credential theft incident.,semantic,0.2,1.0,1.0,0.03414487838745117
+Find the Storm-2139 Azure OpenAI credential theft incident.,reranked,0.2,1.0,1.0,0.04190969467163086
+Find the deepfake phishing incident involving a Maine town.,keyword,0.2,1.0,1.0,0.03516221046447754
+Find the deepfake phishing incident involving a Maine town.,semantic,0.2,1.0,1.0,0.04567265510559082
+Find the deepfake phishing incident involving a Maine town.,reranked,0.2,1.0,1.0,0.03604936599731445
+Find the incident where a Replit agent deleted a database.,keyword,0.2,1.0,1.0,0.03502178192138672
+Find the incident where a Replit agent deleted a database.,semantic,0.2,1.0,1.0,0.0363922119140625
+Find the incident where a Replit agent deleted a database.,reranked,0.2,1.0,1.0,0.04633831977844238
+Find the DeepSeek database exposure incident.,keyword,0.2,1.0,0.5,0.030315399169921875
+Find the DeepSeek database exposure incident.,semantic,0.2,1.0,0.5,0.03287053108215332
+Find the DeepSeek database exposure incident.,reranked,0.2,1.0,0.5,0.03182506561279297
+Find the Salesloft Drift credential theft incident.,keyword,0.2,1.0,1.0,0.03256702423095703
+Find the Salesloft Drift credential theft incident.,semantic,0.2,1.0,1.0,0.03673076629638672
+Find the Salesloft Drift credential theft incident.,reranked,0.2,1.0,1.0,0.03362226486206055

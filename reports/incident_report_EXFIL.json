@@ -1,0 +1,77 @@
+{
+    "incident_id": "2025-05-26-github-mcp-toxic-agent",
+    "title": "GitHub MCP \"toxic agent flow\"",
+    "executive_summary": "Invariant Labs: instructions planted in a public issue made the agent write **private repository source code** into a public PR",
+    "severity": "medium",
+    "attack_categories": [
+        "MCP",
+        "EXFIL"
+    ],
+    "confirmed_harm": false,
+    "source": "https://github.com/invariantlabs-ai/mcp-injection-experiments",
+    "recommendations": [
+        {
+            "attack_category": "MCP Security",
+            "affected_assets": "MCP servers and tools",
+            "detection": "Monitor tool calls",
+            "prevention": "Restrict permissions",
+            "corrective_controls": "Patch vulnerable integrations",
+            "mitigation": "Disable unsafe tools",
+            "approval_status": "Human review required"
+        },
+        {
+            "attack_category": "Data Exfiltration",
+            "affected_assets": "Databases and confidential files",
+            "detection": "Monitor data transfers",
+            "prevention": "Enforce data access controls",
+            "corrective_controls": "Improve data protection policies",
+            "mitigation": "Block unauthorized transfers",
+            "approval_status": "Human review required"
+        }
+    ],
+    "approval_status": "Pending Human Approval",
+    "confidence_level": "a",
+    "model_severity_prediction": {
+        "predicted_severity": "medium",
+        "model_confidence": 0.5764,
+        "human_review_required": true
+    },
+    "model_harm_prediction": {
+        "predicted_confirmed_harm": false,
+        "harm_probability": 0.3,
+        "human_review_required": true
+    },
+    "risk_assessment": {
+        "Risk_Score": 44.0,
+        "Risk_Level": "Medium"
+    },
+    "risk_assumptions": "Exposure and autonomy set to 50 for illustration.",
+    "related_incidents": [
+        {
+            "incident_id": "2026-07-07-gitlost-github-agentic-workflows",
+            "title": "GitLost: GitHub Agentic Workflows leak private repositories",
+            "severity": "medium",
+            "attack_type_code": "IPI;EXFIL",
+            "primary_source_url": "https://noma.security/blog/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos/;https://github.blog/changelog/2026-02-13-github-agentic-workflows-are-now-in-technical-preview/",
+            "similarity_score": 0.6649298071861267
+        },
+        {
+            "incident_id": "2026-02-09-clinejection",
+            "title": "Clinejection",
+            "severity": "critical",
+            "attack_type_code": "SUPPLY;IPI",
+            "primary_source_url": "https://adnanthekhan.com/posts/clinejection/#pre-publication",
+            "similarity_score": 0.5967147350311279
+        },
+        {
+            "incident_id": "2026-05-07-trustfall-rce-yi-ci-hui",
+            "title": "TrustFall: RCE on a single keypress",
+            "severity": "medium",
+            "attack_type_code": "SANDBOX;MCP",
+            "primary_source_url": "https://adversa.ai/blog/trustfall-coding-agent-security-flaw-rce-claude-cursor-gemini-cli-copilot/;https://www.darkreading.com/application-security/trustfall-exposes-claude-code-execution-risk",
+            "similarity_score": 0.590927004814148
+        }
+    ],
+    "governance": "Preserve evidence, maintain audit logs and require human oversight.",
+    "citation_status": "Matched archive record; external verification pending."
+}

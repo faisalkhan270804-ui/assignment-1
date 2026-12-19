@@ -1,0 +1,177 @@
+[
+    {
+        "name": "query_incidents",
+        "title": null,
+        "description": "",
+        "inputSchema": {
+            "properties": {
+                "query": {
+                    "title": "Query",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "query"
+            ],
+            "title": "query_incidentsArguments",
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "title": "Result",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "title": "query_incidentsOutput",
+            "type": "object"
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+    },
+    {
+        "name": "incident_statistics",
+        "title": null,
+        "description": "",
+        "inputSchema": {
+            "properties": {
+                "group_by": {
+                    "title": "Group By",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "group_by"
+            ],
+            "title": "incident_statisticsArguments",
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "title": "Result",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "title": "incident_statisticsOutput",
+            "type": "object"
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+    },
+    {
+        "name": "retrieve_incidents",
+        "title": null,
+        "description": "",
+        "inputSchema": {
+            "properties": {
+                "query": {
+                    "title": "Query",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "query"
+            ],
+            "title": "retrieve_incidentsArguments",
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "title": "Result",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "title": "retrieve_incidentsOutput",
+            "type": "object"
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+    },
+    {
+        "name": "severity_prediction",
+        "title": null,
+        "description": "",
+        "inputSchema": {
+            "properties": {
+                "description": {
+                    "title": "Description",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "description"
+            ],
+            "title": "severity_predictionArguments",
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "title": "Result",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "title": "severity_predictionOutput",
+            "type": "object"
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+    },
+    {
+        "name": "harm_prediction",
+        "title": null,
+        "description": "",
+        "inputSchema": {
+            "properties": {
+                "description": {
+                    "title": "Description",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "description"
+            ],
+            "title": "harm_predictionArguments",
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "title": "Result",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "title": "harm_predictionOutput",
+            "type": "object"
+        },
+        "icons": null,
+        "annotations": null,
+        "meta": null,
+        "execution": null
+    }
+]

@@ -1,0 +1,67 @@
+{
+    "incident_id": "2025-05-14-xai-grok-white-genocide",
+    "title": "xAI Grok \"white genocide\" incident",
+    "executive_summary": "At about 03:15 PST someone **modified Grok's system prompt without authorization**, making it accept and promote the \"white genocide\" narrative whatever was asked. Grok kept inserting South Africa into topics such as baseball, Medicaid, HBO Max and the new pope. xAI admitted it the next day, blamed a \"rogue employee\" and did not disclose the person's identity or any discipline. Remediation: **publishing the system prompt on GitHub**, adding pre-review of prompt changes and setting up a 24/7 monitoring team",
+    "severity": "high",
+    "attack_categories": [
+        "ROGUE"
+    ],
+    "confirmed_harm": true,
+    "source": "https://www.cnn.com/2025/05/16/business/a-rogue-employee-was-behind-groks-unprompted-white-genocide-mentions;https://techcrunch.com/2025/05/15/xai-blames-groks-obsession-with-white-genocide-on-an-unauthorized-modification",
+    "recommendations": [
+        {
+            "attack_category": "Rogue Agent Behavior",
+            "affected_assets": "Autonomous agents",
+            "detection": "Monitor agent actions",
+            "prevention": "Require human approval",
+            "corrective_controls": "Correct agent policies",
+            "mitigation": "Suspend unsafe agents",
+            "approval_status": "Human review required"
+        }
+    ],
+    "approval_status": "Pending Human Approval",
+    "confidence_level": "a",
+    "model_severity_prediction": {
+        "predicted_severity": "high",
+        "model_confidence": 0.3857,
+        "human_review_required": true
+    },
+    "model_harm_prediction": {
+        "predicted_confirmed_harm": true,
+        "harm_probability": 0.7458,
+        "human_review_required": true
+    },
+    "risk_assessment": {
+        "Risk_Score": 67.37,
+        "Risk_Level": "High"
+    },
+    "risk_assumptions": "Exposure and autonomy set to 50 for illustration.",
+    "related_incidents": [
+        {
+            "incident_id": "2026-05-04-grok-bankrbot-mo-er-si",
+            "title": "Grok / Bankrbot Morse-code prompt injection",
+            "severity": "high",
+            "attack_type_code": "IPI;ROGUE",
+            "primary_source_url": "https://oecd.ai/en/incidents/2026-05-04-4a73;https://neuraltrust.ai/blog/grok-morse-code;https://gbhackers.com/hackers-use-morse-code-to-trick-grok-and-bankrbot/",
+            "similarity_score": 0.4873601794242859
+        },
+        {
+            "incident_id": "2026-08-19-grok-mi-ma-xue-wen",
+            "title": "Grok \"cryptographic context injection\": encrypted instructions, plaintext data",
+            "severity": "high",
+            "attack_type_code": "IPI;EXFIL",
+            "primary_source_url": "https://adversa.ai/blog/cryptographic-context-injection-grok-data-theft/;https://thehackernews.com/2026/08/new-cryptographic-context-injection.html",
+            "similarity_score": 0.46076500415802
+        },
+        {
+            "incident_id": "2026-09-08-gtig-prompting-to-autonomy",
+            "title": "GTIG AI threat tracker: from prompting to autonomy",
+            "severity": "info",
+            "attack_type_code": "WEAPON",
+            "primary_source_url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai;https://www.threatops.tech/threat-pulse/gtig-adversarial-ai-agent-enabled-operations-september-2026",
+            "similarity_score": 0.4566735625267029
+        }
+    ],
+    "governance": "Preserve evidence, maintain audit logs and require human oversight.",
+    "citation_status": "Matched archive record; external verification pending."
+}

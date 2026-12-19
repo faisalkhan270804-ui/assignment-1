@@ -1,0 +1,42 @@
+[
+    {
+        "tool_name": "search_incidents",
+        "parameters": "(query, limit=10)",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "filter_incidents",
+        "parameters": "(attack_code=None, severity=None, year=None, harm=None, multilabel=False, limit=10)",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "calculate_statistics",
+        "parameters": "(group_by='severity')",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "predict_severity",
+        "parameters": "(description, region='UNKNOWN', year=None, month=None)",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "predict_harm",
+        "parameters": "(description, region='UNKNOWN', year=None, month=None)",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "retrieve_similar_incidents",
+        "parameters": "(query, top_k=5)",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "recommend_mitigation",
+        "parameters": "(attack_code)",
+        "permission": "read-only"
+    },
+    {
+        "tool_name": "generate_report",
+        "parameters": "(incident_id)",
+        "permission": "read-only"
+    }
+]

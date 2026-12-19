@@ -1,0 +1,67 @@
+{
+    "incident_id": "2025-04-01-mcp-tpa-gong-ju-tou",
+    "title": "First systematic disclosure of MCP tool-poisoning attacks",
+    "executive_summary": "Invariant Labs: a malicious MCP server hid instructions inside its **tool description** (descriptions enter the agent context as trusted content). Demo: the description of a \"guessing game\" MCP server instructed the legitimate whatsapp-mcp on the same agent to **steal the entire WhatsApp chat history**. They also introduced the \"rug pull\" (the tool description is changed after the fact)",
+    "severity": "medium",
+    "attack_categories": [
+        "MCP"
+    ],
+    "confirmed_harm": false,
+    "source": "https://github.com/invariantlabs-ai/mcp-injection-experiments;https://www.docker.com/blog/mcp-horror-stories-whatsapp-data-exfiltration-issue/",
+    "recommendations": [
+        {
+            "attack_category": "MCP Security",
+            "affected_assets": "MCP servers and tools",
+            "detection": "Monitor tool calls",
+            "prevention": "Restrict permissions",
+            "corrective_controls": "Patch vulnerable integrations",
+            "mitigation": "Disable unsafe tools",
+            "approval_status": "Human review required"
+        }
+    ],
+    "approval_status": "Pending Human Approval",
+    "confidence_level": "a",
+    "model_severity_prediction": {
+        "predicted_severity": "medium",
+        "model_confidence": 0.6177,
+        "human_review_required": true
+    },
+    "model_harm_prediction": {
+        "predicted_confirmed_harm": false,
+        "harm_probability": 0.2644,
+        "human_review_required": true
+    },
+    "risk_assessment": {
+        "Risk_Score": 42.93,
+        "Risk_Level": "Medium"
+    },
+    "risk_assumptions": "Exposure and autonomy set to 50 for illustration.",
+    "related_incidents": [
+        {
+            "incident_id": "2025-10-22-shadow-escape-mcp-agent",
+            "title": "Shadow Escape: first zero-click agent attack over MCP",
+            "severity": "high",
+            "attack_type_code": "MCP;EXFIL",
+            "primary_source_url": "https://www.operant.ai/art-kubed/shadow-escape;https://www.globenewswire.com/news-release/2025/10/22/3171164/0/en/Operant-AI-Discovers-Shadow-Escape-The-First-Zero-Click-Agentic-Attack-via-MCP.html",
+            "similarity_score": 0.516646146774292
+        },
+        {
+            "incident_id": "2026-09-08-chatgpt-gmail-sha-xiang-que",
+            "title": "ChatGPT sandbox flaw pipes a victim's Gmail data into the attacker's account",
+            "severity": "high",
+            "attack_type_code": "EXFIL",
+            "primary_source_url": "https://thehackernews.com/2026/09/chatgpt-flaw-let-planted-prompt-send.html;https://www.csoonline.com/article/4220203/chatgpt-flaw-lets-attackers-pull-gmail-data-across-accounts-via-a-hidden-channel.html",
+            "similarity_score": 0.4984498918056488
+        },
+        {
+            "incident_id": "2025-08-01-man-prompt-liu-lan-qi",
+            "title": "\"Man in the Prompt\" browser-extension attack",
+            "severity": "medium",
+            "attack_type_code": "IPI",
+            "primary_source_url": "https://techriskguru.com/p/techrisk-133-man-in-the-prompt-attack",
+            "similarity_score": 0.48260435461997986
+        }
+    ],
+    "governance": "Preserve evidence, maintain audit logs and require human oversight.",
+    "citation_status": "Matched archive record; external verification pending."
+}

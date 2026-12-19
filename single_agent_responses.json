@@ -1,0 +1,484 @@
+[
+    {
+        "query": "Show attack category counts",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "calculate_statistics",
+                    "result": {
+                        "MCP": 31,
+                        "IPI": 52,
+                        "ROGUE": 31,
+                        "CRED": 64,
+                        "EXFIL": 35,
+                        "WEAPON": 61,
+                        "SUPPLY": 39,
+                        "INFRA": 50,
+                        "SANDBOX": 26,
+                        "GOV": 67,
+                        "EVAL": 31,
+                        "OTHER": 24
+                    }
+                }
+            ],
+            "latency_seconds": 0.0011
+        }
+    },
+    {
+        "query": "Show critical incidents in 2026",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "filter_incidents",
+                    "result": {
+                        "total_matches": 39,
+                        "incidents": [
+                            {
+                                "incident_id": "2026-01-31-moltbook-open-database",
+                                "date": "2026-01-31",
+                                "title": "Moltbook database fully open",
+                                "attack_type_code": "CRED",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys;https://www.implicator.ai/moltbook-left-every-ai-agents-api-keys-in-an-open-database-security-researcher-finds/"
+                            },
+                            {
+                                "incident_id": "2026-02-09-clinejection",
+                                "date": "2026-02-09",
+                                "title": "Clinejection",
+                                "attack_type_code": "SUPPLY;IPI",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://adnanthekhan.com/posts/clinejection/#pre-publication"
+                            },
+                            {
+                                "incident_id": "2026-02-20-fortigate-600-devices-compromised",
+                                "date": "2026-02-20",
+                                "title": "AI-augmented actor compromises 600+ FortiGate devices",
+                                "attack_type_code": "WEAPON",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://aws.amazon.com/jp/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/;https://www.bleepingcomputer.com/news/security/amazon-ai-assisted-hacker-breached-600-fortigate-firewalls-in-5-weeks/;https://cyberandramen.net/2026/02/21/llms-in-the-kill-chain-inside-a-custom-mcp-targeting-fortigate-devices-across-continents/"
+                            },
+                            {
+                                "incident_id": "2026-02-25-mexico-nine-agencies-breached",
+                                "date": "2026-02-25",
+                                "title": "Nine Mexican government agencies breached",
+                                "attack_type_code": "WEAPON",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.bloomberg.com/news/articles/2026-02-25/hacker-used-anthropic-s-claude-to-steal-sensitive-mexican-data;https://venturebeat.com/security/claude-mexico-breach-four-blind-domains-security-stack;https://www.upguard.com/news/sat-data-breach-2026-03-02"
+                            },
+                            {
+                                "incident_id": "2026-02-26-claude-code-terraform-destroy-datatalks",
+                                "date": "2026-02-26",
+                                "title": "Claude Code runs terraform destroy on all of DataTalks.Club's production",
+                                "attack_type_code": "ROGUE",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://incidentdatabase.ai/cite/1424/;https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-code-deletes-developers-production-setup-including-its-database-and-snapshots-2-5-years-of-records-were-nuked-in-an-instant"
+                            },
+                            {
+                                "incident_id": "2026-02-28-codewall-breaches-mckinsey-lilli",
+                                "date": "2026-02-28",
+                                "title": "CodeWall breaches McKinsey's internal \"Lilli\" AI platform",
+                                "attack_type_code": "WEAPON;INFRA",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform"
+                            },
+                            {
+                                "incident_id": "2026-03-01-hades-campaign-ai-coding-assistants",
+                                "date": "2026-03-01",
+                                "title": "Hades: a sustained campaign turning AI coding assistants into the attack surface",
+                                "attack_type_code": "SUPPLY;CRED",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://orca.security/resources/blog/hades-pypi-supply-chain-attack/;https://www.morphisec.com/blog/when-your-ai-coding-assistant-becomes-the-attack-the-hades-supply-chain-campaign/;https://www.csoonline.com/article/4182707/meet-hades-the-malware-that-lies-to-ai-security-agents-2.html"
+                            },
+                            {
+                                "incident_id": "2026-03-24-litellm-backdoored-release",
+                                "date": "2026-03-24",
+                                "title": "Backdoored LiteLLM release",
+                                "attack_type_code": "SUPPLY;CRED",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://cloud.google.com/blog/ja/topics/threat-intelligence/ai-vulnerability-exploitation-initial-access;https://theori.io/ko/blog/2026-h1-hot-security-issue-case"
+                            },
+                            {
+                                "incident_id": "2026-03-30-axios-npm-compromised",
+                                "date": "2026-03-30",
+                                "title": "Axios npm package compromised",
+                                "attack_type_code": "SUPPLY",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-actor-targets-axios-npm-package/?hl=en;https://www.elastic.co/security-labs/axios-one-rat-to-rule-them-all;https://github.com/axios/axios/issues/10636"
+                            },
+                            {
+                                "incident_id": "2026-04-16-mcpwn-nginx-ui-in-the-wild",
+                                "date": "2026-04-16",
+                                "title": "MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild",
+                                "attack_type_code": "MCP;INFRA",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://thehackernews.com/2026/04/critical-nginx-ui-vulnerability-cve.html;https://www.esentire.com/security-advisories/nginx-ui-authentication-bypass-vulnerability-cve-2026-33032-exploited;https://www.picussecurity.com/resource/blog/cve-2026-33032-mcpwn-how-a-missing-middleware-call-in-nginx-ui-hands-attackers-full-web-server-takeover"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "latency_seconds": 0.0116
+        }
+    },
+    {
+        "query": "Show multi-label incidents",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "filter_incidents",
+                    "result": {
+                        "total_matches": 113,
+                        "incidents": [
+                            {
+                                "incident_id": "2025-05-01-gitlab-duo-yuan-cheng-ti",
+                                "date": "2025-05-01",
+                                "title": "GitLab Duo remote prompt injection",
+                                "attack_type_code": "IPI;EXFIL",
+                                "severity": "high",
+                                "real_harm_confirmed": 0,
+                                "primary_source_url": "https://www.legitsecurity.com/blog/remote-prompt-injection-in-gitlab-duo;https://thehackernews.com/2025/05/gitlab-duo-vulnerability-enabled.html"
+                            },
+                            {
+                                "incident_id": "2025-05-26-github-mcp-toxic-agent",
+                                "date": "2025-05-26",
+                                "title": "GitHub MCP \"toxic agent flow\"",
+                                "attack_type_code": "MCP;EXFIL",
+                                "severity": "medium",
+                                "real_harm_confirmed": 0,
+                                "primary_source_url": "https://github.com/invariantlabs-ai/mcp-injection-experiments"
+                            },
+                            {
+                                "incident_id": "2025-06-11-echoleak",
+                                "date": "2025-06-11",
+                                "title": "EchoLeak (CVE-2025-32711)",
+                                "attack_type_code": "IPI;EXFIL",
+                                "severity": "high",
+                                "real_harm_confirmed": 0,
+                                "primary_source_url": "https://thehackernews.com/2025/06/zero-click-ai-vulnerability-exposes.html;https://www.businesswire.com/news/home/20250611349150/en"
+                            },
+                            {
+                                "incident_id": "2025-06-13-smithery-ai-lu-jing-chuan-yue",
+                                "date": "2025-06-13",
+                                "title": "Smithery.ai path traversal",
+                                "attack_type_code": "MCP;CRED",
+                                "severity": "medium",
+                                "real_harm_confirmed": 0,
+                                "primary_source_url": "https://www.secrss.com/articles/86614"
+                            },
+                            {
+                                "incident_id": "2025-07-13-amazon-q-extension-poisoned",
+                                "date": "2025-07-13",
+                                "title": "Amazon Q Developer extension poisoned",
+                                "attack_type_code": "SUPPLY;ROGUE",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.404media.co/hacker-plants-computer-wiping-commands-in-amazons-ai-coding-agent/;https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/"
+                            },
+                            {
+                                "incident_id": "2025-08-06-agentflayer-black-hat-usa",
+                                "date": "2025-08-06",
+                                "title": "AgentFlayer zero-click attack set (Black Hat USA)",
+                                "attack_type_code": "IPI;EXFIL",
+                                "severity": "high",
+                                "real_harm_confirmed": 0,
+                                "primary_source_url": "https://labs.zenity.io/p/agentflayer-chatgpt-connectors-0click-attack-5b41;https://hackread.com/agentflayer-0-click-exploit-chatgpt-connectors-steal-data/"
+                            },
+                            {
+                                "incident_id": "2025-08-08-salesloft-drift-oauth-theft",
+                                "date": "2025-08-08",
+                                "title": "Salesloft Drift OAuth token theft",
+                                "attack_type_code": "SUPPLY;CRED",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift;https://thehackernews.com/2025/08/salesloft-oauth-breach-via-drift-ai.html;https://www.finra.org/rules-guidance/guidance/salesloft-drift-AI-supply-chain-attack"
+                            },
+                            {
+                                "incident_id": "2025-08-26-nx-s1ngularity",
+                                "date": "2025-08-26",
+                                "title": "Nx \"s1ngularity\"",
+                                "attack_type_code": "SUPPLY;CRED",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.wiz.io/blog/s1ngularity-supply-chain-attack;https://www.bleepingcomputer.com/news/security/ai-powered-malware-hit-2-180-github-accounts-in-s1ngularity-attack/"
+                            },
+                            {
+                                "incident_id": "2025-09-15-shai-hulud-npm",
+                                "date": "2025-09-15",
+                                "title": "Shai-Hulud npm worm v1",
+                                "attack_type_code": "SUPPLY;CRED",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.wiz.io/blog/shai-hulud-npm-supply-chain-attack;https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+                            },
+                            {
+                                "incident_id": "2025-09-18-shadowleak",
+                                "date": "2025-09-18",
+                                "title": "ShadowLeak",
+                                "attack_type_code": "IPI;EXFIL",
+                                "severity": "high",
+                                "real_harm_confirmed": 0,
+                                "primary_source_url": "https://www.radware.com/getattachment/7bf74537-e90e-414e-a82b-d7b4935bae08/Threat-Advisory-ShadowLeak-Sept-2025.pdf.aspx;https://thehackernews.com/2025/09/shadowleak-zero-click-flaw-leaks-gmail.html"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "latency_seconds": 0.0084
+        }
+    },
+    {
+        "query": "Recommend mitigation for IPI",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "recommend_mitigation",
+                    "result": {
+                        "attack_category": "Indirect Prompt Injection",
+                        "affected_assets": "AI agents and retrieved documents",
+                        "detection": "Detect suspicious instructions",
+                        "prevention": "Treat external content as untrusted",
+                        "corrective_controls": "Strengthen input validation",
+                        "mitigation": "Isolate suspicious content",
+                        "approval_status": "Human review required"
+                    }
+                }
+            ],
+            "latency_seconds": 0.0016
+        }
+    },
+    {
+        "query": "Show confirmed harm incidents",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "filter_incidents",
+                    "result": {
+                        "total_matches": 141,
+                        "incidents": [
+                            {
+                                "incident_id": "2024-12-01-storm-azure-llmjacking",
+                                "date": "2024-12-01",
+                                "title": "Storm-2139 Azure OpenAI LLMjacking",
+                                "attack_type_code": "CRED",
+                                "severity": "high",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/"
+                            },
+                            {
+                                "incident_id": "2025-01-01-maine-town-deepfake-phishing",
+                                "date": "2025-01-01",
+                                "title": "AI phishing and deepfake voice hit a small Maine town",
+                                "attack_type_code": "OTHER",
+                                "severity": "medium",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://genai.owasp.org/2025/03/06/owasp-gen-ai-incident-exploit-round-up-jan-feb-2025/"
+                            },
+                            {
+                                "incident_id": "2025-01-20-hk-voice-clone-usdt-fraud",
+                                "date": "2025-01-20",
+                                "title": "Hong Kong AI voice-clone crypto fraud",
+                                "attack_type_code": "OTHER",
+                                "severity": "medium",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://genai.owasp.org/2025/03/06/owasp-gen-ai-incident-exploit-round-up-jan-feb-2025/"
+                            },
+                            {
+                                "incident_id": "2025-01-26-harbin-asian-winter-games-attack",
+                                "date": "2025-01-26",
+                                "title": "Harbin Asian Winter Games systems attacked",
+                                "attack_type_code": "WEAPON",
+                                "severity": "high",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "http://www.news.cn/sports/20250404/9b6d2457ca41488e87ddbe494c2e3ee1/c.html;https://finance.sina.com.cn/jjxw/2025-04-15/doc-inethkcn7574036.shtml;https://us.china-embassy.gov.cn/chn/zmgx_1/zxxx/202504/t20250404_11588749.htm"
+                            },
+                            {
+                                "incident_id": "2025-01-27-deepseek-zao-gui-mo-gong",
+                                "date": "2025-01-27",
+                                "title": "DeepSeek hit by large-scale attacks, halts signups",
+                                "attack_type_code": "OTHER",
+                                "severity": "medium",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.secrss.com/articles/86614"
+                            },
+                            {
+                                "incident_id": "2025-01-29-deepseek-clickhouse-exposed",
+                                "date": "2025-01-29",
+                                "title": "DeepSeek ClickHouse database left wide open",
+                                "attack_type_code": "INFRA",
+                                "severity": "critical",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak;https://thehackernews.com/2025/01/deepseek-ai-database-exposed-over-1.html"
+                            },
+                            {
+                                "incident_id": "2025-02-01-ollama-fu-wu-qi-gui",
+                                "date": "2025-02-01",
+                                "title": "Thousands of Ollama servers exposed without auth",
+                                "attack_type_code": "INFRA",
+                                "severity": "high",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://www.qianxin.com/news/detail?news_id=13062;https://www.secrss.com/articles/76168;https://blog.nsfocus.net/cnvd-2025-04094/"
+                            },
+                            {
+                                "incident_id": "2025-02-11-omnigpt-shu-ju-xie-lu",
+                                "date": "2025-02-11",
+                                "title": "OmniGPT data leak (claimed)",
+                                "attack_type_code": "OTHER",
+                                "severity": "medium",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://siliconangle.com/2025/02/12/ai-aggregator-omnigpt-reportedly-breached-sensitive-user-data-leaked-online/;https://hackread.com/omnigpt-ai-chatbot-breach-hacker-leak-user-data-messages/"
+                            },
+                            {
+                                "incident_id": "2025-03-01-chatgpt-ssrf-ye-li-yong",
+                                "date": "2025-03-01",
+                                "title": "ChatGPT SSRF CVE-2024-27564 exploited in the wild",
+                                "attack_type_code": "INFRA",
+                                "severity": "high",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://genai.owasp.org/2025/07/14/owasp-gen-ai-incident-exploit-round-up-q225/"
+                            },
+                            {
+                                "incident_id": "2025-03-01-hk-sg-bank-deepfake-voiceprint",
+                                "date": "2025-03-01",
+                                "title": "Deepfake voice defeats bank voiceprint auth in HK and Singapore",
+                                "attack_type_code": "OTHER",
+                                "severity": "high",
+                                "real_harm_confirmed": 1,
+                                "primary_source_url": "https://genai.owasp.org/2025/07/14/owasp-gen-ai-incident-exploit-round-up-q225/"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "latency_seconds": 0.0052
+        }
+    },
+    {
+        "query": "Find similar incidents involving credential theft",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "retrieve_similar_incidents",
+                    "result": [
+                        {
+                            "incident_id": "2026-06-24-operation-endgame-europol-stealc",
+                            "title": "Operation Endgame (Europol) takes down StealC and Amadey",
+                            "severity": "info",
+                            "attack_type_code": "GOV",
+                            "primary_source_url": "https://www.europol.europa.eu/media-press/newsroom/news/global-cyber-strike-disrupts-socgholish-amadey-and-stealc-malware-networks;https://www.microsoft.com/en-us/security/blog/2026/06/24/stealc-and-amadey-breaking-down-infostealers-and-the-cybercrime-services-that-deliver-them/",
+                            "similarity_score": 0.4740828573703766
+                        },
+                        {
+                            "incident_id": "2026-09-18-crowdsec-tanstack-offboarding-breach",
+                            "title": "CrowdSec: a nine-minute repository dump, enabled by an offboarding gap",
+                            "severity": "high",
+                            "attack_type_code": "SUPPLY;CRED",
+                            "primary_source_url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-attack-cyber-firm-crowdsec-github-data;https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html;https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/09/CSA_research_note_crowdsec_tanstack_offboarding_breach_20260920-csa-styled.pdf;https://devops.com/teampcp-supply-chain-attack-leads-to-crowdsec-source-code-being-stolen/",
+                            "similarity_score": 0.432529091835022
+                        },
+                        {
+                            "incident_id": "2026-04-19-vercel-oauth-gong-ying-lian",
+                            "title": "Vercel OAuth supply-chain intrusion",
+                            "severity": "high",
+                            "attack_type_code": "SUPPLY;CRED",
+                            "primary_source_url": "https://vercel.com/kb/bulletin/vercel-april-2026-security-incident;https://www.trendmicro.com/en_us/research/26/d/vercel-breach-oauth-supply-chain.html",
+                            "similarity_score": 0.4205017685890198
+                        },
+                        {
+                            "incident_id": "2025-08-28-transunion-jing-di-san-fang",
+                            "title": "TransUnion leaks 4.4-4.5M people via a third-party app",
+                            "severity": "high",
+                            "attack_type_code": "CRED",
+                            "primary_source_url": "https://www.bleepingcomputer.com/news/security/transunion-suffers-data-breach-impacting-over-44-million-people/;https://www.theregister.com/2025/08/28/transunion_support_app_breach/",
+                            "similarity_score": 0.41607335209846497
+                        },
+                        {
+                            "incident_id": "2025-08-08-salesloft-drift-oauth-theft",
+                            "title": "Salesloft Drift OAuth token theft",
+                            "severity": "critical",
+                            "attack_type_code": "SUPPLY;CRED",
+                            "primary_source_url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift;https://thehackernews.com/2025/08/salesloft-oauth-breach-via-drift-ai.html;https://www.finra.org/rules-guidance/guidance/salesloft-drift-AI-supply-chain-attack",
+                            "similarity_score": 0.41193678975105286
+                        }
+                    ]
+                }
+            ],
+            "latency_seconds": 0.1467
+        }
+    },
+    {
+        "query": "Assess new incident: An AI agent accessed confidential files without permission",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "predict_severity",
+                    "result": {
+                        "predicted_severity": "info",
+                        "model_confidence": 0.2719,
+                        "human_review_required": true
+                    }
+                },
+                {
+                    "tool": "predict_harm",
+                    "result": {
+                        "predicted_confirmed_harm": true,
+                        "harm_probability": 0.7048,
+                        "human_review_required": true
+                    }
+                }
+            ],
+            "latency_seconds": 0.0237
+        }
+    },
+    {
+        "query": "Generate report for 2024-12-01-storm-azure-llmjacking",
+        "response": {
+            "status": "success",
+            "results": [
+                {
+                    "tool": "generate_report",
+                    "result": {
+                        "incident_id": "2024-12-01-storm-azure-llmjacking",
+                        "title": "Storm-2139 Azure OpenAI LLMjacking",
+                        "executive_summary": "Microsoft's DCU filed suit in the Eastern District of Virginia in 2024-12 against 10 \"John Doe\" defendants; stolen credentials were used to take over Azure OpenAI, jailbreak techniques bypassed safeguards and the **service was resold**. The defendants were named publicly on 2025-02-27",
+                        "severity": "high",
+                        "attack_categories": [
+                            "CRED"
+                        ],
+                        "confirmed_harm": true,
+                        "source": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
+                        "recommendations": [
+                            {
+                                "attack_category": "Credential Theft",
+                                "affected_assets": "API keys and accounts",
+                                "detection": "Monitor authentication logs",
+                                "prevention": "Secure secret storage",
+                                "corrective_controls": "Rotate exposed credentials",
+                                "mitigation": "Revoke compromised access",
+                                "approval_status": "Human review required"
+                            }
+                        ],
+                        "approval_status": "Pending Human Approval"
+                    }
+                }
+            ],
+            "latency_seconds": 0.0029
+        }
+    }
+]

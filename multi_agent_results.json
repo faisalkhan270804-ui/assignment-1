@@ -1,0 +1,103 @@
+[
+    {
+        "query": "Show attack category counts",
+        "results": [
+            {
+                "agent": "Data Analysis Agent",
+                "tool": "calculate_statistics",
+                "output": {
+                    "MCP": 31,
+                    "IPI": 52,
+                    "ROGUE": 31,
+                    "CRED": 64,
+                    "EXFIL": 35,
+                    "WEAPON": 61,
+                    "SUPPLY": 39,
+                    "INFRA": 50,
+                    "SANDBOX": 26,
+                    "GOV": 67,
+                    "EVAL": 31,
+                    "OTHER": 24
+                }
+            }
+        ],
+        "trace": [
+            "Supervisor: Tasks delegated",
+            "Data Analysis Agent: calculate_statistics completed",
+            "Verification Agent: Output presence checked",
+            "Reporting Agent: Results consolidated"
+        ],
+        "approval_status": "Review required",
+        "status": "finished"
+    },
+    {
+        "query": "Recommend mitigation for IPI",
+        "results": [
+            {
+                "agent": "Mitigation Agent",
+                "tool": "recommend_mitigation",
+                "output": {
+                    "attack_category": "Indirect Prompt Injection",
+                    "affected_assets": "AI agents and retrieved documents",
+                    "detection": "Detect suspicious instructions",
+                    "prevention": "Treat external content as untrusted",
+                    "corrective_controls": "Strengthen input validation",
+                    "mitigation": "Isolate suspicious content",
+                    "approval_status": "Human review required"
+                }
+            },
+            {
+                "agent": "Threat Intelligence Agent",
+                "tool": "threat_intelligence",
+                "output": {
+                    "category": "IPI",
+                    "definition": "Malicious instructions embedded in external content",
+                    "impact": "Agent manipulation"
+                }
+            }
+        ],
+        "trace": [
+            "Supervisor: Tasks delegated",
+            "Mitigation Agent: recommend_mitigation completed",
+            "Verification Agent: Output presence checked",
+            "Threat Intelligence Agent: threat_intelligence completed",
+            "Verification Agent: Output presence checked",
+            "Reporting Agent: Results consolidated"
+        ],
+        "approval_status": "Review required",
+        "status": "finished"
+    },
+    {
+        "query": "Assess new incident: AI agent accessed confidential data.",
+        "results": [
+            {
+                "agent": "Prediction Agent",
+                "tool": "predict_severity",
+                "output": {
+                    "predicted_severity": "info",
+                    "model_confidence": 0.2963,
+                    "human_review_required": true
+                }
+            },
+            {
+                "agent": "Prediction Agent",
+                "tool": "predict_harm",
+                "output": {
+                    "predicted_confirmed_harm": true,
+                    "harm_probability": 0.6698,
+                    "human_review_required": true
+                }
+            }
+        ],
+        "trace": [
+            "Supervisor: Tasks delegated",
+            "Prediction Agent: predict_severity completed",
+            "Verification Agent: Output presence checked",
+            "Prediction Agent: predict_harm completed",
+            "Verification Agent: Output presence checked",
+            "Reporting Agent: Results consolidated"
+        ],
+        "approval_status": "Review required",
+        "status": "finished"
+    }
+]

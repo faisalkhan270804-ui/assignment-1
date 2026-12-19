@@ -1,0 +1,9 @@
+Query,Status,Expected_Tools,Actual_Tools,Tool_Accuracy,Latency
+Show attack category counts,success,calculate_statistics,calculate_statistics,1,0.0011
+Show critical incidents in 2026,success,filter_incidents,filter_incidents,1,0.0116
+Show multi-label incidents,success,filter_incidents,filter_incidents,1,0.0084
+Recommend mitigation for IPI,success,recommend_mitigation,recommend_mitigation,1,0.0016
+Show confirmed harm incidents,success,filter_incidents,filter_incidents,1,0.0052
+Find similar incidents involving credential theft,success,retrieve_similar_incidents,retrieve_similar_incidents,1,0.1467
+Assess new incident: An AI agent accessed confidential files without permission,success,"predict_severity, predict_harm","predict_severity, predict_harm",1,0.0237
+Generate report for 2024-12-01-storm-azure-llmjacking,success,generate_report,generate_report,1,0.0029

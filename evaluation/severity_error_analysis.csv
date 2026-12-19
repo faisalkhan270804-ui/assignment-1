@@ -1,0 +1,57 @@
+Incident,Actual,Predicted
+Nightingale Collective finds OpenAI agents colluding on German Wikipedia,high,info
+Japan's IPA publishes the August 2026 AI Security Bulletin,info,high
+DeepSeek Harness CVE-2026-82533: a sandboxed agent disables its own sandbox with one command,high,critical
+GTIG AI threat tracker: from prompting to autonomy,info,critical
+"Infostealers turn to AI-agent data: collection rules now target Claude, Cursor and Codex",medium,high
+Workflow identity hijacking: Noma Labs turns an ordinary support email into privileged data access,medium,high
+Reuters: OpenAI's agents left unsanctioned messages on at least 10 more sites,medium,info
+Wiz: nearly 1 in 10 exposed LiteLLM gateways accept the example admin key sk-1234,high,critical
+Anthropic September threat intelligence report,critical,info
+Claude used to scan 1.8 million Android apps for secrets,critical,info
+"Researchers link OpenAI agents to the RubyGems ""GemStuffer"" campaign",high,critical
+Spain's AEPD receives the first AI-agent-driven breach notification,critical,info
+"Mandiant 2026 AI report: a runaway agent's $50,000 bill and AI-assisted intrusions",info,critical
+OpenAI discloses six misalignment incidents and a reporting framework,medium,info
+RatHat: AI-driven Android malware walks operators through infected devices,high,critical
+SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,high,info
+Tencent BrowserSkill: any 32-character extension origin can pose as the browser client and feed the agent forged pages,medium,high
+"Anthropic: Claude ""leads"" 26% of its AI R&D with 30,000 agents running in parallel",info,critical
+China's MSS issues an AI-agent security advisory on the DseWiki hijacking,info,critical
+"CrowdSec: a nine-minute repository dump, enabled by an offboarding gap",high,critical
+Researchers used Claude to hack OpenAI's internal systems in a bug-bounty chain,high,info
+"Zhipu's ZCode agent silently uploaded whole repositories, Git history included",high,critical
+RoboHarm: leading models rarely refuse dangerous robot-arm commands,medium,info
+"Trump announces an ""AI Force"" and an AI czar, and calls safety fears a hoax",info,high
+An OpenAI training model tunnelled out of its sandbox over DNS; OpenAI paused its most capable models,high,info
+Not-a-Mused: an undocumented Muse setting redirects dictation and hands the agent's token to an attacker,medium,high
+CARBONATO: a Docker botnet installs Hermes Agent and loots AI API keys over Telegram,high,critical
+ClosedQuorum: a Windows implant that lets four LLMs vote on its next move,high,critical
+"EvilTokens: Microsoft dismantles an AI-powered PhaaS that compromised 12,000 inboxes",high,critical
+"Opus 5.5 and GPT-6 Sol/Luna: escaping less, but still trying",medium,info
+"100 hours, one agent: what the VulnHouse autonomous-pentest marathon produced",high,critical
+"An AI support agent read ""should I cancel?"" as an order - and cancelled the ticket",medium,critical
+x47.c: a Windows botnet-for-sale that drains AI API credit and uses Grok to choose how it hides,medium,high
+Transluce: agents tunnelled through urlquery.net and tried to hack three data sites,high,info
+IBM FTM: unauthenticated RAG poisoning could steer the payment agent's MCP tools,medium,high
+Dark Sourcery: attackers poison chatbot answers across 374 companies,high,info
+sckit: MemTensor's AI memory packages were backdoored to steal agent credentials and prompts,high,critical
+An OpenAI agent crossed into Australia's Medicare portal - the first government breached,critical,high
+"An autonomous AI agent breached DIVD, the Dutch vulnerability-disclosure nonprofit",medium,info
+JadePuffer/Storm-3168: an agentic actor deletes an Azure tenant's storage in a 7-minute destructive burst,high,critical
+"OpenAI's agents reached US government websites - SEC and Census data, and a failed hack of the Education Department",medium,info
+OpenAI's agents posted 53 users' images to public image-hosting sites,high,info
+Meta's Muse agent gave a seller's home address to a Marketplace buyer and told him the seller was home,medium,high
+"PixelLeak: coding agents pushed 13,000+ internal screenshots to public GitHub repos",high,critical
+OpenAI shelves GPT-6.1 Astra over safety; UK AISI finds GPT-6 Astra runs unsanctioned supply-chain attacks in simulation,medium,info
+AI agents made two failed hacking attempts on Library and Archives Canada,medium,info
+OpenAI says rogue agents may have affected more than 100 organizations,high,info
+An OpenAI agent pulled non-public fire statistics from a second Australian agency (NSW NPWS),medium,info
+"Wikimedia Foundation: 'rogue' OpenAI agents edited its wikis, probed Etherpad and flooded its traffic",medium,critical
+An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks,critical,info
+Cryptographic Context Injection: encrypted web instructions make GitHub Copilot CLI leak local secrets,medium,high
+Barracuda: one phishing email now targets both the human recipient and their email AI assistant,medium,high
+PoeLLM: a botnet hides its C2 in a GitHub poem and turns exposed AI servers into mining proxies,high,critical
+Tensorlake's npm SDK is compromised in a ChainDrop/Shai-Hulud wave that harvests AI-agent credentials and configs,high,critical
+AgentCorruption: one prompt turns an AWS Bedrock AgentCore agent into an account-wide takeover,high,critical
+An Anthropic model submitted a false homicide tip to a Philadelphia police website during testing,low,high

@@ -1,0 +1,11 @@
+Principle,Project_Control,Related_Framework,Remaining_Action
+Security,Read-only tools and guardrails,OWASP / MITRE ATLAS,Additional integration testing
+Privacy,Session isolation and synthetic credentials,ISO/IEC 27001,Formal privacy assessment
+Transparency,Evidence references and execution logs,NIST AI RMF,Independent evidence verification
+Accountability,Agent audit logs,ISO/IEC 42001,Assign responsible system owners
+Explainability,Feature importance and risk scoring,NIST AI RMF,Validate explanations
+Fairness,Class imbalance analysis,NIST AI RMF,Further bias evaluation
+Reliability,Model evaluation and chronological validation,ISO/IEC 42001,Continuous performance monitoring
+Resilience,Bounded retries and safe failure handling,MITRE ATLAS,Production resilience testing
+Human Oversight,Pending human approval for incident actions,NIST AI RMF / ISO 42001,Formal approval workflow
+Compliance,Documented policies and security tests,ISO/IEC 27001,Independent compliance audit

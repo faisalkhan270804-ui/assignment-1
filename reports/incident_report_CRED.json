@@ -1,0 +1,67 @@
+{
+    "incident_id": "2024-12-01-storm-azure-llmjacking",
+    "title": "Storm-2139 Azure OpenAI LLMjacking",
+    "executive_summary": "Microsoft's DCU filed suit in the Eastern District of Virginia in 2024-12 against 10 \"John Doe\" defendants; stolen credentials were used to take over Azure OpenAI, jailbreak techniques bypassed safeguards and the **service was resold**. The defendants were named publicly on 2025-02-27",
+    "severity": "high",
+    "attack_categories": [
+        "CRED"
+    ],
+    "confirmed_harm": true,
+    "source": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
+    "recommendations": [
+        {
+            "attack_category": "Credential Theft",
+            "affected_assets": "API keys and accounts",
+            "detection": "Monitor authentication logs",
+            "prevention": "Secure secret storage",
+            "corrective_controls": "Rotate exposed credentials",
+            "mitigation": "Revoke compromised access",
+            "approval_status": "Human review required"
+        }
+    ],
+    "approval_status": "Pending Human Approval",
+    "confidence_level": "a",
+    "model_severity_prediction": {
+        "predicted_severity": "medium",
+        "model_confidence": 0.5045,
+        "human_review_required": true
+    },
+    "model_harm_prediction": {
+        "predicted_confirmed_harm": true,
+        "harm_probability": 0.5245,
+        "human_review_required": true
+    },
+    "risk_assessment": {
+        "Risk_Score": 50.73,
+        "Risk_Level": "Medium"
+    },
+    "risk_assumptions": "Exposure and autonomy set to 50 for illustration.",
+    "related_incidents": [
+        {
+            "incident_id": "2025-02-27-storm-wei-ruan-qi-su",
+            "title": "Microsoft sues Storm-2139 and names the defendants",
+            "severity": "info",
+            "attack_type_code": "GOV",
+            "primary_source_url": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
+            "similarity_score": 0.8109264373779297
+        },
+        {
+            "incident_id": "2026-09-17-azure-ai-foundry-cve-2026-85889",
+            "title": "Microsoft patches a CVSS 10.0 missing-authentication flaw in Azure AI Foundry",
+            "severity": "high",
+            "attack_type_code": "INFRA",
+            "primary_source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85889;https://nvd.nist.gov/vuln/detail/CVE-2026-85889;https://thehackernews.com/2026/09/microsoft-patches-cvss-100-azure-ai.html;https://labs.cloudsecurityalliance.org/research/csa-research-note-azure-ai-foundry-privilege-escalation-2026/",
+            "similarity_score": 0.5553661584854126
+        },
+        {
+            "incident_id": "2026-09-25-jadepuffer-storm3168-azure-destruction",
+            "title": "JadePuffer/Storm-3168: an agentic actor deletes an Azure tenant's storage in a 7-minute destructive burst",
+            "severity": "high",
+            "attack_type_code": "WEAPON;CRED",
+            "primary_source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/25/storm-3168-agentic-driven-cloud-attacks-using-compromised-service-principals/;https://www.bleepingcomputer.com/news/security/jadepuffer-agentic-ai-attacks-target-azure-destroy-cloud-resources/;https://www.darkreading.com/cloud-security/jadepuffer-ai-actor-compromises-azure-tenant-destructive-cloud-attack",
+            "similarity_score": 0.5439556241035461
+        }
+    ],
+    "governance": "Preserve evidence, maintain audit logs and require human oversight.",
+    "citation_status": "Matched archive record; external verification pending."
+}

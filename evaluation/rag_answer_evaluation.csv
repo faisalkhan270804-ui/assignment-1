@@ -1,0 +1,21 @@
+Method,Query,Answer,Faithfulness_Proxy,Unsupported_Word_Rate,Latency
+LLM Only,Find the Storm-2139 Azure OpenAI credential theft incident.,Storm-2139 Azure OpenAI credential theft incident,0.2857142857142857,0.7142857142857143,0.7392299175262451
+keyword,Find the Storm-2139 Azure OpenAI credential theft incident.,[E2],0.0,1.0,0.734259843826294
+semantic,Find the Storm-2139 Azure OpenAI credential theft incident.,[E2],0.0,1.0,0.6642191410064697
+reranked,Find the Storm-2139 Azure OpenAI credential theft incident.,[E2],0.0,1.0,0.6556522846221924
+LLM Only,Find the deepfake phishing incident involving a Maine town.,a phishing scam,0.0,1.0,0.3496208190917969
+keyword,Find the deepfake phishing incident involving a Maine town.,[E1],0.0,1.0,0.4898955821990967
+semantic,Find the deepfake phishing incident involving a Maine town.,[E1],0.0,1.0,0.661750316619873
+reranked,Find the deepfake phishing incident involving a Maine town.,"[E1] AI phishing and deepfake voice hit a small Maine town. Impersonating town officials to approve tens of thousands of dollars in payments [E2] EvilTokens: Microsoft dismantles an AI-powered PhaaS that compromised 12,000 inboxes. [E3] Barracuda: one phishing email now targets both the human recipient and their email AI assistant. [",0.24444444444444444,0.7555555555555555,8.936532974243164
+LLM Only,Find the incident where a Replit agent deleted a database.,a user deleted a database,0.5,0.5,1.2576313018798828
+keyword,Find the incident where a Replit agent deleted a database.,[E1] Replit Agent deleted a production database.,0.5714285714285714,0.4285714285714286,2.0893142223358154
+semantic,Find the incident where a Replit agent deleted a database.,[E1],0.0,1.0,1.3058795928955078
+reranked,Find the incident where a Replit agent deleted a database.,[E1],0.0,1.0,1.242882251739502
+LLM Only,Find the DeepSeek database exposure incident.,DeepSeek is a database of information about the DeepSeek virus.,0.2222222222222222,0.7777777777777778,1.3739140033721924
+keyword,Find the DeepSeek database exposure incident.,"[E1] DeepSeek ClickHouse database left wide open. Wiz found unauthenticated public ClickHouse instances (oauth2callback.deepseek.com:9000, dev.deepseek.com:9000) where the /play path allowed running arbitrary SQL. The log_stream table held **over 1M log entries** (earliest 2025-01-06)",0.8571428571428571,0.1428571428571429,8.697644710540771
+semantic,Find the DeepSeek database exposure incident.,"[E3] DeepSeek database exposure window closed. OWASP records the exposure window as 01-29  03-03 [E2] DeepSeek ClickHouse database left wide open. Wiz found unauthenticated public ClickHouse instances (oauth2callback.deepseek.com:9000, dev.deepseek.com:9000) where the /play path allowed",0.5806451612903226,0.4193548387096774,8.022247314453125
+reranked,Find the DeepSeek database exposure incident.,"[E3] DeepSeek database exposure window closed. OWASP records the exposure window as 01-29  03-03 [E2] DeepSeek ClickHouse database left wide open. Wiz found unauthenticated public ClickHouse instances (oauth2callback.deepseek.com:9000, dev.deepseek.com:9000) where the /play path allowed",0.5806451612903226,0.4193548387096774,7.369913578033447
+LLM Only,Find the Salesloft Drift credential theft incident.,Salesloft Drift is a company that sells and operates a number of products. It is a company that sells and operates a number of products.,0.3076923076923077,0.6923076923076923,1.093353033065796
+keyword,Find the Salesloft Drift credential theft incident.,[E3],0.0,1.0,0.44989633560180664
+semantic,Find the Salesloft Drift credential theft incident.,[E1] Salesloft Drift credential theft.,0.2,0.8,0.7018864154815674
+reranked,Find the Salesloft Drift credential theft incident.,[E1] Salesloft Drift credential theft.,0.2,0.8,0.7135834693908691
